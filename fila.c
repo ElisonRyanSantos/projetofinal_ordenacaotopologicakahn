@@ -2,9 +2,9 @@
 #include "fila.h"
 
 struct fila {
-    int *dados;   /* vetor que guarda os números */
-    int inicio;   /* posição de quem sai */
-    int fim;      /* posição onde entra o próximo */
+    int *dados;   
+    int inicio;   
+    int fim;      
 };
 
 Fila *fila_criar(int capacidade) {
